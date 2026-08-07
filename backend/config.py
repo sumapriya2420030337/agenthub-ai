@@ -12,6 +12,9 @@ class Settings(BaseSettings):
     # ----------------------------
     APP_NAME: str = "AgentHub AI"
     APP_VERSION: str = "1.0.0"
+    APP_NAME: str = "AgentHub AI"
+    APP_VERSION: str = "1.0.0"
+
     DEBUG: bool = True
 
     HOST: str = "0.0.0.0"
@@ -41,12 +44,21 @@ class Settings(BaseSettings):
     # ----------------------------
     # Networking
     # ----------------------------
+    # AI
+    GROQ_API_KEY: str = Field(default="")
+    GROQ_MODEL: str = "openai/gpt-oss-120b"
+
+    # Backend B Registry API
+    REGISTRY_BASE_URL: str = "http://localhost:8001"
+
+    # Networking
     REQUEST_TIMEOUT: int = 30
 
     model_config = SettingsConfigDict(
         env_file=".env",
         case_sensitive=True,
         extra="ignore",
+        extra="ignore"
     )
 
 

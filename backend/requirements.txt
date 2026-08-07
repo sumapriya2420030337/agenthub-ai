@@ -20,3 +20,23 @@ pytest-asyncio==1.1.0
 python-multipart==0.0.20
 
 loguru==0.7.3
+fastapi
+uvicorn[standard]
+
+pydantic>=2.7
+pydantic-settings
+
+python-dotenv
+
+httpx
+
+groq
+
+sqlalchemy
+
+pytest
+pytest-asyncio
+
+typing_extensions
+
+python-json-logger
