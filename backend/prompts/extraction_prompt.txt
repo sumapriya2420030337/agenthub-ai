@@ -1,0 +1,56 @@
+Extract structured constraints from the user's request.
+
+Return ONLY valid JSON.
+
+Schema:
+
+{
+  "task": string | null,
+  "input_type": string | null,
+  "output_type": string | null,
+  "language": string | null,
+  "budget": number | null,
+  "priority": string | null
+}
+
+Rules:
+
+- Return only JSON.
+- Do not add explanations.
+- Use null for unknown values.
+- Budget must be numeric.
+- Priority must be one of:
+  - quality
+  - speed
+  - price
+  - balanced
+
+Example 1
+
+Input:
+Summarize this PDF in Telugu.
+
+Output:
+{
+  "task": "summarization",
+  "input_type": "pdf",
+  "output_type": "text",
+  "language": "Telugu",
+  "budget": null,
+  "priority": "quality"
+}
+
+Example 2
+
+Input:
+Translate this document to French under $2.
+
+Output:
+{
+  "task": "translation",
+  "input_type": "document",
+  "output_type": "text",
+  "language": "French",
+  "budget": 2,
+  "priority": "price"
+}
