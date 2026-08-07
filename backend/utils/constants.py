@@ -1,3 +1,12 @@
+API_PREFIX = "/api/v1"
+
+DEFAULT_TRUST_SCORE = 75
+
+DEFAULT_AVAILABLE = True
+
+DEFAULT_TIMEOUT = 30
+
+MAX_TRUST_SCORE = 100
 """
 Application-wide constants.
 """
